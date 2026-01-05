@@ -8,6 +8,14 @@ Query the Spirit Protocol ecosystem directly from Claude Code.
 # Clone the skill to your Claude Code skills directory
 mkdir -p ~/.claude/skills
 git clone https://github.com/spirit-protocol/claude-skill-spirit ~/.claude/skills/spirit-ecosystem
+```
+
+That's it! Claude Code will discover the skill automatically.
+
+## One-liner Install
+
+```bash
+mkdir -p ~/.claude/skills && git clone https://github.com/spirit-protocol/claude-skill-spirit ~/.claude/skills/spirit-ecosystem
 
 # Or copy manually:
 cp -r /path/to/spirit-ecosystem ~/.claude/skills/
